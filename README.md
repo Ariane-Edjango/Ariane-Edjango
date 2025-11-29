@@ -62,12 +62,12 @@ J’apprends, je construis et j’améliore mes compétences dans ces domaines :
 
 ## Objectifs à court et moyen terme
 
-🎯 **D’ici 3 mois :**
+**D’ici 3 mois :**
 - Objectif 1: Maîtriser Git et GitHub
 - Objectif 2: Construire mon premier projet JavaScript
 - Objectif 3: Maîtriser Figma
 
-🌍 **D’ici 6 à 12 mois :**
+**D’ici 6 à 12 mois :**
 - Objectif 1: Réaliser une maquette toute faite avec Figma
 - Objectif 2: Maîtriser CSS Tailwind
 - Objectif 3: Réaliser un projet complet
@@ -94,7 +94,7 @@ J’apprends, je construis et j’améliore mes compétences dans ces domaines :
 
 ## Citation qui m’inspire
 
-> "[Voir le verre à moitié vide]"  
+> "Voir le verre à moitié vide, pas à moitié plein."  
 
 ---
 
